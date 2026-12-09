@@ -1,20 +1,20 @@
 {
-  "name": "vector",
-  "package": "vector",
-  "version": "1.0.0",
-  "title": "مكتبة vector — مكتبة vector للغة APL للغة APL",
-  "description": "مكتبة vector للغة APL. كلمات عربية للغة APL تلف حزمة vector.",
-  "entry": "vector_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "vector"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "vector"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-vector"
+ "name": "vector",
+ "package": "vector",
+ "version": "1.0.0",
+ "title": "مكتبة vector للغة APL",
+ "description": "مكتبة vector للغة APL. كلمات عربية للغة APL تلف حزمة vector.",
+ "entry": "vector_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "vector"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "vector"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-vector"
 }
