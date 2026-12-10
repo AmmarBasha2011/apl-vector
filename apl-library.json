@@ -3,7 +3,7 @@
  "package": "vector",
  "version": "1.0.0",
  "title": "مكتبة vector للغة APL",
- "description": "مكتبة vector للغة APL. كلمات عربية للغة APL تلف حزمة vector.",
+ "description": "أصناف المتجهات وحسابها بأسماء عربية: الجمع والضرب.",
  "entry": "vector_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
